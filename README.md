@@ -23,7 +23,7 @@ Os notebooks combinam explicações, código e resultados para explorar como a p
 | [Atividade 1](Atividade1_CN.ipynb) | **Erros numéricos.** Truncamento, arredondamento e propagação de erros no cálculo da vazão de um nanocateter. | [Colab][colab-1] |
 | [Atividade 2](Atividade2_CN.ipynb) | **Estabilidade e overflow.** Simulação de escoamento entre placas com Euler explícito e diferenças finitas centrais. | [Colab][colab-2] |
 | [Atividade 3](Atividade3_CN.ipynb) | **Raízes de funções.** Comparação entre bisseção, Newton–Raphson e secante, com animações das iterações. | [Colab][colab-3] |
-| [Atividade 4](Atividade4_CN.ipynb) | O arquivo está vazio no repositório. | — |
+| [Atividade 4](Atividade4_CN.ipynb) | **Eliminação de Gauss.** Resolução de um sistema linear com três incógnitas, com animação das operações nas linhas da matriz e dos planos no espaço. | [Colab][colab-4] |
 | [Atividade 5](Atividade5_CN.ipynb) | **Sistemas lineares.** Eliminação de Gauss sem pivoteamento, com resolução manual e aplicação a um balanço térmico. | [Colab][colab-5] |
 | [Atividade 6](Atividade6_CN.ipynb) | **Método de Gauss–Seidel.** Solução iterativa de um sistema linear e acompanhamento do erro entre iterações. | [Colab][colab-6] |
 | [Atividade 7](Atividade7_CN.ipynb) | **Interpolação polinomial.** Estimativas entre pontos medidos, extrapolação e efeito do grau do polinômio. | [Colab][colab-7] |
@@ -61,6 +61,7 @@ Use o Colab para executar a etapa de download dos GIFs e da tabela de resultados
 [colab-1]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade1_CN.ipynb
 [colab-2]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade2_CN.ipynb
 [colab-3]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade3_CN.ipynb
+[colab-4]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade4_CN.ipynb
 [colab-5]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade5_CN.ipynb
 [colab-6]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade6_CN.ipynb
 [colab-7]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade7_CN.ipynb
