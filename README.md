@@ -49,12 +49,14 @@ python -m jupyterlab
 
 Use o Colab para executar a etapa de download dos GIFs e da tabela de resultados da Atividade 3. Essa etapa usa `google.colab.files`.
 
-## Materiais de apoio
+## Complemento das Atividades 3 e 6
 
 - [Atividade 6 em PDF](Atividade6_CNpdf.pdf)
+- [Arquivo do Mathcha](Atividade3-Matcha_CN)
+
+## Atividade das Funções em Python e a Literatura Matemática
 - [Funções em Python (PDF)](Fun%C3%A7%C3%B5es%20em%20Python.pdf)
 - [Minha Literatura Matemática (PDF)](Minha%20Literatura%20Matem%C3%A1tica.pdf)
-- [Arquivo do Mathcha](Atividade3-Matcha_CN)
 
 [colab-1]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade1_CN.ipynb
 [colab-2]: https://colab.research.google.com/github/vicayumi/Calculo_Numerico/blob/main/Atividade2_CN.ipynb
